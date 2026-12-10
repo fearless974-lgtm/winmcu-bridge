@@ -1,0 +1,20 @@
+[project]
+name = "winmcu-bridge"
+version = "0.1.0"
+description = "Framed, CRC-checked serial link between a Windows host and ESP32/STM32 microcontrollers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Aakash Antony Joseph" }]
+dependencies = []
+
+[project.optional-dependencies]
+serial = ["pyserial>=3.5"]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["winmcu_bridge"]
